@@ -1,0 +1,14 @@
+[
+    {
+        "flightNumber": "AA-123",
+        "destination": "Cleveland",
+        "price": 384.21,
+        "seatsAvailable": 247
+    },
+    {
+        "flightNumber": "DA-362",
+        "destination": "Dublin",
+        "price": 1394.23,
+        "seatsAvailable": 43
+    }
+]

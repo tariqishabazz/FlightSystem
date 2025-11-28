@@ -1,0 +1,10 @@
+        body { font-family: sans-serif; padding: 20px; }
+        
+        .flight-card { 
+            border: 1px solid #ccc; 
+            padding: 10px; 
+            margin-bottom: 10px; 
+            border-radius: 5px;
+        }
+        
+        .price { color: green; font-weight: bold; }
